@@ -15,3 +15,9 @@ Install
 ```
 make DESTDIR=/some-dir/ install
 ```
+5.smb.conf  
+```
+[global]
+   vfs object = my_notify
+   ...
+```
