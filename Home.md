@@ -15,6 +15,11 @@ Install
 ```
 make DESTDIR=/some-dir/ install
 ```
+tar
+```
+cd /some-dir
+tar zcf samba.tar.gz *
+```
 smb.conf  
 ```
 [global]
